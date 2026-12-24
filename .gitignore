@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+.env
+
+node_modules/
+.expo/
+.env*
+.DS_Store
