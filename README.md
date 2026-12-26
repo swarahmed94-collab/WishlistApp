@@ -5,7 +5,7 @@ React Native / Expo / TypeScript / Redux Toolkit / Axios.
 `npm install`, then `npx expo start`.
 
 ## Features
-Home, search, category filters, product details, wishlist, cart quantities and local profile. Wishlist, cart and profile are persisted with AsyncStorage. Product data comes from DummyJSON REST API; wishlist/cart/profile are local demo features, not authenticated server endpoints. Prices are USD.
+Home, search, category filters, product details, server-backed wishlist and cart, registration and login.
 
 ## Structure
 `src/core` HTTP client and errors; `src/domain` product contracts; `src/data` repository and storage; `src/presentation` Redux state and UI.
@@ -15,3 +15,16 @@ Run `npm run typecheck`. On a device, add a favorite, open Wishlist, remove it, 
 ## 🎥 Application Demo
 
 [Watch the React Native Wishlist Demo](https://drive.google.com/file/d/1AKXddNuipZBsRl1KVW51yox0lhhLCJN8/view?usp=sharing)
+
+
+<!-- ROUTE_API_START -->
+## Route API integration
+
+Base URL: https://ecommerce.routemisr.com/api/v1
+
+[Course API documentation](https://documenter.getpostman.com/view/5709532/2s93JqTRWN)
+
+Create an account or sign in to use the wishlist and cart. Both are stored on the API server; the session is saved using Expo SecureStore. Prices are displayed in EGP. No payments are implemented.
+
+Run `npx expo start --clear`. Check `npm run typecheck` before submitting. Replace the previous demo link with the new recording.
+<!-- ROUTE_API_END -->

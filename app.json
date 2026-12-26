@@ -1,1 +1,12 @@
-{"expo":{"name":"Route Shop","slug":"route-shop-wishlist","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"light"}}
+{
+  "expo": {
+    "name": "Route Shop",
+    "slug": "route-shop-wishlist",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
