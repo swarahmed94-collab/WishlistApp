@@ -6,3 +6,9 @@ node_modules/
 .expo/
 .env*
 .DS_Store
+
+.test-build/
+
+.bundle-check/
+
+.env.*

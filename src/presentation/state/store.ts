@@ -1,5 +1,7 @@
 import {configureStore,createSlice,PayloadAction} from '@reduxjs/toolkit';
-import {Cart,Product,Session} from '../domain/product';
+import type {Cart} from '../../domain/entities/Cart';
+import type {Product} from '../../domain/entities/Product';
+import type {Session} from '../../domain/entities/Session';
 interface State {session:Session|null;products:Product[];wishlist:Product[];cart:Cart}
 const initialState:State={session:null,products:[],wishlist:[],cart:{lines:[],total:0}};
 const slice=createSlice({name:'shop',initialState,reducers:{
